@@ -1,0 +1,141 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Open Sans', sans-serif; color: #1a1a1a; background: #fff; }
+
+    .hero {
+      background: linear-gradient(135deg, #f8f4ef, #fff8f0);
+      padding: 60px 20px 80px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(26px, 5vw, 50px);
+      color: #2d1f0e;
+      max-width: 680px;
+      margin: 0 auto 20px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #5a4a3a;
+      max-width: 480px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero img {
+      max-width: 560px;
+      width: 100%;
+      margin: 40px auto 0;
+      display: block;
+      border-radius: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #c8711a;
+      color: #fff;
+      padding: 18px 48px;
+      border-radius: 50px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { background: #a85c10; }
+
+    .benefits {
+      padding: 70px 20px;
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .benefits h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      color: #2d1f0e;
+      margin-bottom: 48px;
+    }
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .benefit-card {
+      background: #faf7f3;
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    .benefit-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    .benefit-card h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 17px;
+      color: #2d1f0e;
+      margin-bottom: 8px;
+    }
+    .benefit-card p { font-size: 14px; color: #6b5a48; line-height: 1.6; }
+
+    .reviews {
+      background: #2d1f0e;
+      padding: 70px 20px;
+      text-align: center;
+    }
+    .reviews h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      color: #f8f0e3;
+      margin-bottom: 48px;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .review {
+      background: rgba(255,255,255,.07);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: left;
+    }
+    .review img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 12px;
+    }
+    .review p { font-size: 14px; color: #e2d4c1; line-height: 1.7; margin-bottom: 12px; }
+    .review strong { font-size: 13px; color: #c8a882; }
+
+    .cta {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #f8f4ef, #fff8f0);
+    }
+    .cta h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 34px;
+      color: #2d1f0e;
+      margin-bottom: 14px;
+    }
+    .cta p { font-size: 16px; color: #5a4a3a; margin-bottom: 32px; }
+
+    footer {
+      background: #1a1109;
+      color: #7a6a5a;
+      text-align: center;
+      padding: 22px 20px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 480px) {
+      .btn { padding: 16px 32px; font-size: 15px; }
+    }
